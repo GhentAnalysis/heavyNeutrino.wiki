@@ -23,3 +23,11 @@ git commit -m"<comment>"
 git push myfork
 ```
 Go to your fork on https://github.com and initiate the pull request
+
+# Updating your fork with the latest changes from the GhentAnalysis repository
+```
+git remote add ghent https://github.com/<user>/heavyNeutrino
+git fetch ghent
+git rebase ghent/master
+git push myfork
+``
