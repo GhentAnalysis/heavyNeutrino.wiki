@@ -5,7 +5,9 @@ source setup.sh
 ```
 If you need to alter the setup chain, modify the setup.sh script. In this way, we keep the setup instructions clean, simple and stable. The CMSSW and/or heavyNeutrino branch (default: master) can be changed in the setup.sh script if needed.
 
-If you have already [forked](https://github.com/GhentAnalysis/heavyNeutrino/network/members) the heavyNeutrino repository, the setup.sh script will automatically use your fork and update the selected branch to the latsst commits in the GhentAnalysis repository. If your fork is ahead of the GhentAnalysis repository for this branch, conflicts may arise (but you should always do a pull request once you have finished a new feature, so this should never happen).
+If you have already [forked](https://github.com/GhentAnalysis/heavyNeutrino/network/members) the heavyNeutrino repository, the setup.sh script will automatically use your fork and update the selected branch to the latest commits in the GhentAnalysis repository. If your fork is ahead of the GhentAnalysis repository for this branch, conflicts may arise (but you should always do a pull request once you have finished a new feature, so this should never happen).
+
+If you don't have a fork, you will work directly on GhentAnalysis: be **careful**, you can mess things up easily
 
 # Committing changes to your fork
 Suitable for small changes in one or a few specific files:
