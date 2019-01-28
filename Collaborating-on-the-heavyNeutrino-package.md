@@ -26,3 +26,11 @@ cd heavyNeutrino/multilep/test/testing
 
 # Making a pull request
 Simply go to your fork on https://github.com and initiate the pull request, add a reviewer if you are not sure if everything is ok.
+
+# Update a branch in your fork with the latest changes in the GhentAnalysis repository
+Commands to do locally:
+```
+git fetch ghent
+git merge ghent/master             # or branch of your choice
+git push                           # also update your github  
+```
