@@ -34,3 +34,9 @@ git fetch ghent
 git merge ghent/master             # or branch of your choice
 git push                           # also update your github  
 ```
+# Emergency commands
+If you did a wrong push or merge you can revert the branch to a given commit in the past using following commands:
+```
+git log                            # to show the list of commits, look here for the hash of the commit you want to return to
+git reset --hard <hash>            # put in here the hash
+git push origin --force            # alternatively, use ghent instead of origin if you have to fix it in the GhentAnalysis fork
