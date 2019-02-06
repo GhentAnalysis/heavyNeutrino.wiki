@@ -19,7 +19,7 @@
   * It adds an additional commit with a log file in which you can see which test samples failed, and which branches were added/changed/removed
   * If the test shows that you caused unwanted changes, a segfault, or a CMSSW run-time error: fix it asap, and repeat the commit/runTests procedure before pushing
   * Code for running the tests:
-```
-cd heavyNeutrino/multilep/test/testing
-./runTests.py
-```
+    ```
+    cd heavyNeutrino/multilep/test/testing
+    ./runTests.py
+    ```
