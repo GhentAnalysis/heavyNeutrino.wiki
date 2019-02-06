@@ -4,4 +4,4 @@
 
 * **Guidelines**  
   * [Branch management](Branch-management)
-  * [Commit guidelines](Commits-guidelines)
+  * [Commit guidelines](Commit-guidelines)
