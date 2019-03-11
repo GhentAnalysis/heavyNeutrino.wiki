@@ -24,7 +24,7 @@ cd heavyNeutrino/multilep/test/testing
 ./runTests.py
 ```
 
-If one of the test fails you could fix the latest commit using:
+If one of the test fails you could avoid spoiling the git history by adding the fixes to your latest commit:
 ```
 git commit --amend
 ```
