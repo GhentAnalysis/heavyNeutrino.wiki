@@ -13,7 +13,7 @@ If you don't have a fork, you will work directly on GhentAnalysis: be **careful*
 Suitable for small changes in one or a few specific files:
 ```
 git add <file>
-git commit -m"<comment>"
+git commit
 git push
 ```
 
