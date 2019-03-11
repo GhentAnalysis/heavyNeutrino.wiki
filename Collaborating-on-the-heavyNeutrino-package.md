@@ -24,6 +24,11 @@ cd heavyNeutrino/multilep/test/testing
 ./runTests.py
 ```
 
+If one of the test fails you could fix the latest commit using:
+```
+git commit --amend
+```
+
 # Making a pull request
 Simply go to your fork on https://github.com and initiate the pull request, add a reviewer if you are not sure if everything is ok.
 
