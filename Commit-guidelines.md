@@ -5,6 +5,7 @@
 * **Do not commit very short-lived temporary tests**
   * It is not really useful to have [this](https://github.com/GhentAnalysis/heavyNeutrino/commit/25524fd77e8ca351d09245c6755c873b95f13f91), followed by [this](https://github.com/GhentAnalysis/heavyNeutrino/commit/5812af00f5bb3e0d5ddcb0515118ad42088ece6c) immediately followed by [this](https://github.com/GhentAnalysis/heavyNeutrino/commit/43504a5c16f8bd96c8593881e5a008e5acea45db), followed by [this](https://github.com/GhentAnalysis/heavyNeutrino/commit/9d2b1b0d6d8e5662f2bb8906d5800b5c06074476) and [this](https://github.com/GhentAnalysis/heavyNeutrino/commit/0c6a73ed02287c53b794a05a5a8b1cde9e0dd2c7) and [this](https://github.com/GhentAnalysis/heavyNeutrino/commit/a2f1cf216140dfacccd518d4fb86e02191a19795) in your git history
   * Never put [code in comments](https://github.com/GhentAnalysis/heavyNeutrino/commit/0a0f8f6f614f072f18351b9eb2349a58a6fe55c5) (both for deprecated code and temporary test code), the old code is anyway somewhere in the git history and the commented code could confuse people and yourself in the future
+  * Please always use 4-space indentation as this is used in most of the framework. (Yes, also you Tom :) )
 
 * **Write a useful commit message**
   * Make sure the message shows why you are doing this commit
