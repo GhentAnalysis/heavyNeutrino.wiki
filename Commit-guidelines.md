@@ -25,3 +25,5 @@
     cd heavyNeutrino/multilep/test/testing
     ./runTests.py
     ```
+
+* **When writing out arrays of variable size ALWAYS initialize the array-size to 0 in-class
