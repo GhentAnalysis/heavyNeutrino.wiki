@@ -26,3 +26,4 @@
     ./runTests.py
     ```
 * **When writing out arrays of variable size ALWAYS initialize the array-size to 0 in-class**
+  * In cases where the array-size does not get set (say some information is not available for given sample), the unitialized array size might be very large, or might just be 0. This will cause seemingly-random and EXTREMELY HARD to debug errors.
