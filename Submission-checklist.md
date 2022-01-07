@@ -14,12 +14,12 @@ https://twiki.cern.ch/twiki/bin/view/CMS/L1PrefiringWeightRecipe
 - storeJecSources should be set as long as there as precision measurements going on in the group, can always be needed
 - the sample list name should contain the year and ideally some name that makes the batch of samples recognizable
 - even if all samples seem to have been submitted successfully some might not have been submitted, one way to check:
-run " for folder in */*/*; do crab status "$folder" >> crabStatusLog.txt ; done " in your crab folder, then check this log
+run  `for folder in */*/*; do crab status "$folder" >> crabStatusLog.txt ; done`  in your crab folder, then check this log
 the folders for failing jobs in the crab directory should be deleted before resubmitting
 - is the skim you're using loose enough for everyone?
 - recommendations for what exact name to use for primary datasets / eras has changed in the past. Check if this happened again 
 - when processing the TTW EWK samples Kirill privately produced a change needs to be made in multilep.py:
-lheEventInfo  = cms.InputTag("externalLHEProducer")      -->     lheEventInfo  = cms.InputTag("source")
+`lheEventInfo  = cms.InputTag("externalLHEProducer")      -->     lheEventInfo  = cms.InputTag("source")`
 Otherwise psweights and other lhe info will not be available. Don't forget to put it back
 
 # Sample lists:
