@@ -5,3 +5,4 @@
 * **Guidelines**  
   * [Branch management](Branch-management)
   * [Commit guidelines](Commit-guidelines)
+  * [Submission checklist](Submission-checklist)
