@@ -9,7 +9,8 @@ https://twiki.cern.ch/twiki/bin/view/CMS/L1PrefiringWeightRecipe
 
 # Things to check when submitting samples for general use:
 - are the GlobalTags updated? Check on https://twiki.cern.ch/twiki/bin/view/CMS/PdmVRun2LegacyAnalysis
-- storeAllTauID should be set for anything Liam uses  (please confirm) 
+- storeAllTauID should be set for anything Liam uses\
+    _Confirmed. It should be used in general if you want access to all deepTau information instead of the set standard working point._
 - storeLheParticles should be set for TTGamma samples only (so that events with photon _lhePt < 10 can be removed)
 - storeJecSources should be set as long as there as precision measurements going on in the group, can always be needed
 - the sample list name should contain the year and ideally some name that makes the batch of samples recognizable
