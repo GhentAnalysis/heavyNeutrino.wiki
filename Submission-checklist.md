@@ -6,6 +6,8 @@
 - - 2016 Singe Muon trigger set: add  HLT_IsoMu22_eta2p1  and  HLT_IsoTkMu22_eta2p1
 - prefiring corrections are now available for both electrons and muons, and are relevant for all 3 years (2018 no longer unaffected)
 https://twiki.cern.ch/twiki/bin/view/CMS/L1PrefiringWeightRecipe 
+- there are now 46 psWeights available (index 0 through 45) (currently storing 14). 
+  The ordering has changed so that we need indices 4,5, 26, and 27 --> we're currently not storing the last 2
 
 # Things to check when submitting samples for general use:
 - are the GlobalTags updated? Check on https://twiki.cern.ch/twiki/bin/view/CMS/PdmVRun2LegacyAnalysis
