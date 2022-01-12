@@ -7,7 +7,8 @@
 - prefiring corrections are now available for both electrons and muons, and are relevant for all 3 years (2018 no longer unaffected)
 https://twiki.cern.ch/twiki/bin/view/CMS/L1PrefiringWeightRecipe 
 - there are now 46 psWeights available (index 0 through 45) (currently storing 14). 
-  The ordering has changed so that we need indices 4,5, 26, and 27 --> we're currently not storing the last 2
+  The ordering has changed so that we need indices 4,5, 26, and 27 --> we're currently not storing the last 2.
+  In principle the order depends on the pythia8 version, so we need to be sure it's consistent for all UL samples.
 
 # Things to check when submitting samples for general use:
 - are the GlobalTags updated? Check on https://twiki.cern.ch/twiki/bin/view/CMS/PdmVRun2LegacyAnalysis
