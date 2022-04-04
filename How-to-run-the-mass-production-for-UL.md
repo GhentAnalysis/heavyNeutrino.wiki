@@ -18,4 +18,18 @@ Congratulations!
 
 ## Submitting jobs to crab
 If you have not yet navigated to "multilep/test", do so now.\
-To be continued
+The submitAll.py script is responsible for submitting all jobs automatically and can be run using:\
+`python submitAll.py <sample list>`\
+
+The sample lists to be used are:
+
+* MC
+  * sampleLists/singlelepton_MC_2016_ULpreVFPv5.txt
+  * sampleLists/singlelepton_MC_2016_ULpostVFPv5.txt
+  * sampleLists/singlelepton_MC_2017_ULv5.txt
+  * sampleLists/singlelepton_MC_2018_ULv5.txt
+
+* Data
+  * sampleLists/singlelepton_data_UL2016.txt
+  * sampleLists/singlelepton_data_UL2017.txt
+  * sampleLists/singlelepton_data_UL2018.txt
