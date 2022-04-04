@@ -19,7 +19,7 @@ Congratulations!
 ## Submitting jobs to crab
 If you have not yet navigated to "multilep/test", do so now.\
 The submitAll.py script is responsible for submitting all jobs automatically and can be run using:\
-`python submitAll.py <sample list>`\
+`python submitAll.py <sample list>`
 
 The sample lists to be used are:
 
