@@ -10,6 +10,7 @@ When you have an account, log into one of the m-machines and set your github env
 For fresh production you should always get a new working setup, so you will first need to run the setup command:\
 `wget https://raw.githubusercontent.com/GhentAnalysis/heavyNeutrino/UL_master/setup.sh`\
 `source setup.sh`\
+`voms-proxy-init --voms cms`
 
 ## Getting a grid certificate
 In order to make use of our ntuplizing services, you will need a grid certificate in order to access central samples and make use of the CRAB service. Fortunately the admins of the Belgian Tier 2 cluster have provided you with a handy list of steps to follow to get your own grid certificate: 
