@@ -27,6 +27,8 @@ If you have not yet navigated to "multilep/test", do so now.\
 The submitAll.py script is responsible for submitting all jobs automatically and can be run using:\
 `python submitAll.py <sample list>`
 
+NOTE: If you're submitting a full list this might take a while, so you might want to run this in a screen session
+
 The sample lists to be used are:
 
 * MC
