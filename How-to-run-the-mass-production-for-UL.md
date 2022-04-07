@@ -3,7 +3,7 @@ At the moment you need a github account to be able to use the setup script. If y
 
 When you have an account, log into one of the m-machines and set your github environment:\
 `ssh -X -o ServerAliveInterval=100 <username>@mlong.iihe.ac.be`\
-`git config --global user.name "Your name here"`
+`git config --global user.name "Your name here"`\
 `git config --global user.email "your_email@example.com"`
 
 ## Getting the setup
