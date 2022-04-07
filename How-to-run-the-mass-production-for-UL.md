@@ -7,13 +7,9 @@ When you have an account, log into one of the m-machines and set your github env
 `git config --global user.email "your_email@example.com"`
 
 ## Getting the setup
-If you do not already have a working setup, you will first need to run the setup command:\
+For fresh production you should always get a new working setup, so you will first need to run the setup command:\
 `wget https://raw.githubusercontent.com/GhentAnalysis/heavyNeutrino/UL_master/setup.sh`\
 `source setup.sh`\
-If you do already have a working setup, make sure it is in the correct CMSSW version (which you can find in the setup script above, currently CMSSW_10_6_27) and make sure to fetch the latest version. In general you should always use a fresh setup so all the corrections are the final version.\
-`git fetch ghent`\
-`git merge ghent/UL_master`\
-`scram b -j8`
 
 ## Getting a grid certificate
 In order to make use of our ntuplizing services, you will need a grid certificate in order to access central samples and make use of the CRAB service. Fortunately the admins of the Belgian Tier 2 cluster have provided you with a handy list of steps to follow to get your own grid certificate: 
