@@ -4,7 +4,7 @@ If you do not already have a working setup, you will first need to run the setup
 `source setup.sh`\
 If you do already have a working setup, make sure it is in the correct CMSSW version (which you can find in the setup script above, currently CMSSW_10_6_27) and make sure to fetch the latest version\
 `git fetch ghent`\
-`git merge ghent/UL_master`
+`git merge ghent/UL_master`\
 `scram b -j8`
 
 ## Getting a grid certificate
