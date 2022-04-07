@@ -1,8 +1,16 @@
+## Setting your github environment
+At the moment you need a github account to be able to use the setup script. If you do not have a github account yet, you can make one here: https://github.com/
+
+When you have an account, log into one of the m-machines and set your github environment:\
+`ssh -X -o ServerAliveInterval=100 <username>@mlong.iihe.ac.be`\
+`git config --global user.name "Your name here"`
+`git config --global user.email "your_email@example.com"`
+
 ## Getting the setup
 If you do not already have a working setup, you will first need to run the setup command:\
 `wget https://raw.githubusercontent.com/GhentAnalysis/heavyNeutrino/UL_master/setup.sh`\
 `source setup.sh`\
-If you do already have a working setup, make sure it is in the correct CMSSW version (which you can find in the setup script above, currently CMSSW_10_6_27) and make sure to fetch the latest version\
+If you do already have a working setup, make sure it is in the correct CMSSW version (which you can find in the setup script above, currently CMSSW_10_6_27) and make sure to fetch the latest version. In general you should always use a fresh setup so all the corrections are the final version.\
 `git fetch ghent`\
 `git merge ghent/UL_master`\
 `scram b -j8`
