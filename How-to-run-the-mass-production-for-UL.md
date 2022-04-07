@@ -1,3 +1,6 @@
+### IMPORTANT BEFORE STARTING:
+For ntuple production, you will need the latest corrections. Since they are linked to existing github projects, you should always do a fresh install of the framework with the setup script. To do this, open a fresh terminal where you are not in any existing cmsenv and start the install in the directory of your choice.
+
 ## Setting your github environment
 At the moment you need a github account to be able to use the setup script. If you do not have a github account yet, you can make one here: https://github.com/
 
